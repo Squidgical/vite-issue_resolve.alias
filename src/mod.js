@@ -1,1 +1,1 @@
-export const foo = "bar";
+import foo from "$broke/foo.js"; // instead of "$broke:/foo.js"

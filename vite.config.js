@@ -9,7 +9,7 @@ export default defineConfig({
         replacement: path.resolve(__dirname, "src"),
       },
       {
-        find: "broke:/",
+        find: "$broke",
         replacement: path.resolve(__dirname, "src"),
       },
     ],
