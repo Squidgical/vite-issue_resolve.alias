@@ -5,7 +5,7 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: "$okay:/",
+        find: "$okay",
         replacement: path.resolve(__dirname, "src"),
       },
       {
